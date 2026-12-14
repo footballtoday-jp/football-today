@@ -2951,17 +2951,6 @@
     "awayJp": []
   },
   {
-    "dateJst": "2026-12-03",
-    "timeJst": "29:00",
-    "utcDate": "2026-12-03T20:00:00Z",
-    "competition": "PL",
-    "league": "🇬🇧 プレミアリーグ",
-    "homeNameJa": "トッテナム",
-    "awayNameJa": "Fulham FC",
-    "homeJp": [],
-    "awayJp": []
-  },
-  {
     "dateJst": "2026-12-04",
     "timeJst": "28:00",
     "utcDate": "2026-12-04T19:00:00Z",
@@ -2989,10 +2978,10 @@
     "dateJst": "2026-12-04",
     "timeJst": "28:45",
     "utcDate": "2026-12-04T19:45:00Z",
-    "competition": "FL1",
-    "league": "🇫🇷 リーグ・アン",
-    "homeNameJa": "Toulouse FC",
-    "awayNameJa": "PSG",
+    "competition": "SA",
+    "league": "🇮🇹 セリエA",
+    "homeNameJa": "Bologna FC 1909",
+    "awayNameJa": "ローマ",
     "homeJp": [],
     "awayJp": []
   },
@@ -3000,10 +2989,10 @@
     "dateJst": "2026-12-04",
     "timeJst": "28:45",
     "utcDate": "2026-12-04T19:45:00Z",
-    "competition": "SA",
-    "league": "🇮🇹 セリエA",
-    "homeNameJa": "Bologna FC 1909",
-    "awayNameJa": "ローマ",
+    "competition": "FL1",
+    "league": "🇫🇷 リーグ・アン",
+    "homeNameJa": "Toulouse FC",
+    "awayNameJa": "PSG",
     "homeJp": [],
     "awayJp": []
   },
@@ -3017,19 +3006,6 @@
     "awayNameJa": "RCD Espanyol de Barcelona",
     "homeJp": [],
     "awayJp": []
-  },
-  {
-    "dateJst": "2026-12-05",
-    "timeJst": "21:30",
-    "utcDate": "2026-12-05T12:30:00Z",
-    "competition": "PL",
-    "league": "🇬🇧 プレミアリーグ",
-    "homeNameJa": "チェルシー",
-    "awayNameJa": "リヴァプール",
-    "homeJp": [],
-    "awayJp": [
-      "遠藤航"
-    ]
   },
   {
     "dateJst": "2026-12-05",
@@ -3060,6 +3036,19 @@
   },
   {
     "dateJst": "2026-12-05",
+    "timeJst": "21:30",
+    "utcDate": "2026-12-05T12:30:00Z",
+    "competition": "PL",
+    "league": "🇬🇧 プレミアリーグ",
+    "homeNameJa": "チェルシー",
+    "awayNameJa": "リヴァプール",
+    "homeJp": [],
+    "awayJp": [
+      "遠藤航"
+    ]
+  },
+  {
+    "dateJst": "2026-12-05",
     "timeJst": "22:00",
     "utcDate": "2026-12-05T13:00:00Z",
     "competition": "PD",
@@ -3079,6 +3068,35 @@
     "awayNameJa": "Como 1907",
     "homeJp": [],
     "awayJp": []
+  },
+  {
+    "dateJst": "2026-12-05",
+    "timeJst": "23:30",
+    "utcDate": "2026-12-05T14:30:00Z",
+    "competition": "BL1",
+    "league": "🇩🇪 ブンデスリーガ",
+    "homeNameJa": "1. FC Union Berlin",
+    "awayNameJa": "Hamburger SV",
+    "homeJp": [],
+    "awayJp": []
+  },
+  {
+    "dateJst": "2026-12-05",
+    "timeJst": "23:30",
+    "utcDate": "2026-12-05T14:30:00Z",
+    "competition": "BL1",
+    "league": "🇩🇪 ブンデスリーガ",
+    "homeNameJa": "フライブルク",
+    "awayNameJa": "ホッフェンハイム",
+    "homeJp": [
+      "鈴木唯人",
+      "山本理仁",
+      "長田澪",
+      "後藤啓介"
+    ],
+    "awayJp": [
+      "町田浩樹"
+    ]
   },
   {
     "dateJst": "2026-12-05",
@@ -3123,31 +3141,32 @@
   },
   {
     "dateJst": "2026-12-05",
-    "timeJst": "23:30",
-    "utcDate": "2026-12-05T14:30:00Z",
-    "competition": "BL1",
-    "league": "🇩🇪 ブンデスリーガ",
-    "homeNameJa": "1. FC Union Berlin",
-    "awayNameJa": "Hamburger SV",
-    "homeJp": [],
-    "awayJp": []
+    "timeJst": "24:00",
+    "utcDate": "2026-12-05T15:00:00Z",
+    "competition": "PL",
+    "league": "🇬🇧 プレミアリーグ",
+    "homeNameJa": "アストン・ヴィラ",
+    "awayNameJa": "クリスタル・パレス",
+    "homeJp": [
+      "鈴木彩艶"
+    ],
+    "awayJp": [
+      "鎌田大地",
+      "冨安健洋"
+    ]
   },
   {
     "dateJst": "2026-12-05",
-    "timeJst": "23:30",
-    "utcDate": "2026-12-05T14:30:00Z",
-    "competition": "BL1",
-    "league": "🇩🇪 ブンデスリーガ",
-    "homeNameJa": "フライブルク",
-    "awayNameJa": "ホッフェンハイム",
-    "homeJp": [
-      "鈴木唯人",
-      "山本理仁",
-      "長田澪",
-      "後藤啓介"
-    ],
+    "timeJst": "24:00",
+    "utcDate": "2026-12-05T15:00:00Z",
+    "competition": "ELC",
+    "league": "🏴 EFLチャンピオンシップ",
+    "homeNameJa": "Charlton Athletic FC",
+    "awayNameJa": "バーミンガム",
+    "homeJp": [],
     "awayJp": [
-      "町田浩樹"
+      "岩田智輝",
+      "藤本寛也"
     ]
   },
   {
@@ -3197,41 +3216,11 @@
     "utcDate": "2026-12-05T15:00:00Z",
     "competition": "ELC",
     "league": "🏴 EFLチャンピオンシップ",
-    "homeNameJa": "Charlton Athletic FC",
-    "awayNameJa": "バーミンガム",
-    "homeJp": [],
-    "awayJp": [
-      "岩田智輝",
-      "藤本寛也"
-    ]
-  },
-  {
-    "dateJst": "2026-12-05",
-    "timeJst": "24:00",
-    "utcDate": "2026-12-05T15:00:00Z",
-    "competition": "ELC",
-    "league": "🏴 EFLチャンピオンシップ",
     "homeNameJa": "Stoke City FC",
     "awayNameJa": "QPR",
     "homeJp": [],
     "awayJp": [
       "斉藤光毅"
-    ]
-  },
-  {
-    "dateJst": "2026-12-05",
-    "timeJst": "24:00",
-    "utcDate": "2026-12-05T15:00:00Z",
-    "competition": "PL",
-    "league": "🇬🇧 プレミアリーグ",
-    "homeNameJa": "アストン・ヴィラ",
-    "awayNameJa": "クリスタル・パレス",
-    "homeJp": [
-      "鈴木彩艶"
-    ],
-    "awayJp": [
-      "鎌田大地",
-      "冨安健洋"
     ]
   },
   {
@@ -3299,6 +3288,19 @@
     "dateJst": "2026-12-05",
     "timeJst": "26:30",
     "utcDate": "2026-12-05T17:30:00Z",
+    "competition": "PD",
+    "league": "🇪🇸 ラ・リーガ",
+    "homeNameJa": "Villarreal CF",
+    "awayNameJa": "レアル・ソシエダ",
+    "homeJp": [],
+    "awayJp": [
+      "久保建英"
+    ]
+  },
+  {
+    "dateJst": "2026-12-05",
+    "timeJst": "26:30",
+    "utcDate": "2026-12-05T17:30:00Z",
     "competition": "PL",
     "league": "🇬🇧 プレミアリーグ",
     "homeNameJa": "Nottingham Forest FC",
@@ -3321,19 +3323,6 @@
       "小杉啓太"
     ],
     "awayJp": []
-  },
-  {
-    "dateJst": "2026-12-05",
-    "timeJst": "26:30",
-    "utcDate": "2026-12-05T17:30:00Z",
-    "competition": "PD",
-    "league": "🇪🇸 ラ・リーガ",
-    "homeNameJa": "Villarreal CF",
-    "awayNameJa": "レアル・ソシエダ",
-    "homeJp": [],
-    "awayJp": [
-      "久保建英"
-    ]
   },
   {
     "dateJst": "2026-12-05",
@@ -3368,27 +3357,12 @@
     "dateJst": "2026-12-05",
     "timeJst": "28:45",
     "utcDate": "2026-12-05T19:45:00Z",
-    "competition": "FL1",
-    "league": "🇫🇷 リーグ・アン",
-    "homeNameJa": "Paris FC",
-    "awayNameJa": "Le Mans FC",
+    "competition": "SA",
+    "league": "🇮🇹 セリエA",
+    "homeNameJa": "ナポリ",
+    "awayNameJa": "US Lecce",
     "homeJp": [],
     "awayJp": []
-  },
-  {
-    "dateJst": "2026-12-05",
-    "timeJst": "28:45",
-    "utcDate": "2026-12-05T19:45:00Z",
-    "competition": "FL1",
-    "league": "🇫🇷 リーグ・アン",
-    "homeNameJa": "Racing Club de Lens",
-    "awayNameJa": "ル・アーヴル",
-    "homeJp": [],
-    "awayJp": [
-      "瀬古歩夢",
-      "水多海斗",
-      "中村草太"
-    ]
   },
   {
     "dateJst": "2026-12-05",
@@ -3418,10 +3392,25 @@
     "dateJst": "2026-12-05",
     "timeJst": "28:45",
     "utcDate": "2026-12-05T19:45:00Z",
-    "competition": "SA",
-    "league": "🇮🇹 セリエA",
-    "homeNameJa": "ナポリ",
-    "awayNameJa": "US Lecce",
+    "competition": "FL1",
+    "league": "🇫🇷 リーグ・アン",
+    "homeNameJa": "Racing Club de Lens",
+    "awayNameJa": "ル・アーヴル",
+    "homeJp": [],
+    "awayJp": [
+      "瀬古歩夢",
+      "水多海斗",
+      "中村草太"
+    ]
+  },
+  {
+    "dateJst": "2026-12-05",
+    "timeJst": "28:45",
+    "utcDate": "2026-12-05T19:45:00Z",
+    "competition": "FL1",
+    "league": "🇫🇷 リーグ・アン",
+    "homeNameJa": "Paris FC",
+    "awayNameJa": "Le Mans FC",
     "homeJp": [],
     "awayJp": []
   },
@@ -3429,10 +3418,10 @@
     "dateJst": "2026-12-05",
     "timeJst": "29:00",
     "utcDate": "2026-12-05T20:00:00Z",
-    "competition": "PD",
-    "league": "🇪🇸 ラ・リーガ",
-    "homeNameJa": "バルセロナ",
-    "awayNameJa": "RC Celta de Vigo",
+    "competition": "PL",
+    "league": "🇬🇧 プレミアリーグ",
+    "homeNameJa": "Brentford FC",
+    "awayNameJa": "マンチェスター・シティ",
     "homeJp": [],
     "awayJp": []
   },
@@ -3451,10 +3440,10 @@
     "dateJst": "2026-12-05",
     "timeJst": "29:00",
     "utcDate": "2026-12-05T20:00:00Z",
-    "competition": "PL",
-    "league": "🇬🇧 プレミアリーグ",
-    "homeNameJa": "Brentford FC",
-    "awayNameJa": "マンチェスター・シティ",
+    "competition": "PD",
+    "league": "🇪🇸 ラ・リーガ",
+    "homeNameJa": "バルセロナ",
+    "awayNameJa": "RC Celta de Vigo",
     "homeJp": [],
     "awayJp": []
   },
@@ -3541,19 +3530,6 @@
     "dateJst": "2026-12-06",
     "timeJst": "23:00",
     "utcDate": "2026-12-06T14:00:00Z",
-    "competition": "FL1",
-    "league": "🇫🇷 リーグ・アン",
-    "homeNameJa": "ES Troyes AC",
-    "awayNameJa": "リヨン",
-    "homeJp": [],
-    "awayJp": [
-      "中村敬斗"
-    ]
-  },
-  {
-    "dateJst": "2026-12-06",
-    "timeJst": "23:00",
-    "utcDate": "2026-12-06T14:00:00Z",
     "competition": "PL",
     "league": "🇬🇧 プレミアリーグ",
     "homeNameJa": "Newcastle United FC",
@@ -3582,6 +3558,19 @@
     "awayNameJa": "Fulham FC",
     "homeJp": [],
     "awayJp": []
+  },
+  {
+    "dateJst": "2026-12-06",
+    "timeJst": "23:00",
+    "utcDate": "2026-12-06T14:00:00Z",
+    "competition": "FL1",
+    "league": "🇫🇷 リーグ・アン",
+    "homeNameJa": "ES Troyes AC",
+    "awayNameJa": "リヨン",
+    "homeJp": [],
+    "awayJp": [
+      "中村敬斗"
+    ]
   },
   {
     "dateJst": "2026-12-06",
@@ -3624,10 +3613,10 @@
     "dateJst": "2026-12-06",
     "timeJst": "25:30",
     "utcDate": "2026-12-06T16:30:00Z",
-    "competition": "PL",
-    "league": "🇬🇧 プレミアリーグ",
-    "homeNameJa": "トッテナム",
-    "awayNameJa": "アーセナル",
+    "competition": "BL1",
+    "league": "🇩🇪 ブンデスリーガ",
+    "homeNameJa": "SV 07 Elversberg",
+    "awayNameJa": "VfB Stuttgart",
     "homeJp": [],
     "awayJp": []
   },
@@ -3635,10 +3624,10 @@
     "dateJst": "2026-12-06",
     "timeJst": "25:30",
     "utcDate": "2026-12-06T16:30:00Z",
-    "competition": "BL1",
-    "league": "🇩🇪 ブンデスリーガ",
-    "homeNameJa": "SV 07 Elversberg",
-    "awayNameJa": "VfB Stuttgart",
+    "competition": "PL",
+    "league": "🇬🇧 プレミアリーグ",
+    "homeNameJa": "トッテナム",
+    "awayNameJa": "アーセナル",
     "homeJp": [],
     "awayJp": []
   },
@@ -3791,6 +3780,17 @@
     "utcDate": "2026-12-08T20:00:00Z",
     "competition": "CL",
     "league": "🇪🇺 UEFAチャンピオンズリーグ",
+    "homeNameJa": "マンチェスター・ユナイテッド",
+    "awayNameJa": "RB Leipzig",
+    "homeJp": [],
+    "awayJp": []
+  },
+  {
+    "dateJst": "2026-12-08",
+    "timeJst": "29:00",
+    "utcDate": "2026-12-08T20:00:00Z",
+    "competition": "CL",
+    "league": "🇪🇺 UEFAチャンピオンズリーグ",
     "homeNameJa": "アストン・ヴィラ",
     "awayNameJa": "PSG",
     "homeJp": [
@@ -3815,8 +3815,19 @@
     "utcDate": "2026-12-08T20:00:00Z",
     "competition": "CL",
     "league": "🇪🇺 UEFAチャンピオンズリーグ",
-    "homeNameJa": "マンチェスター・ユナイテッド",
-    "awayNameJa": "RB Leipzig",
+    "homeNameJa": "ローマ",
+    "awayNameJa": "Sporting Clube de Portugal",
+    "homeJp": [],
+    "awayJp": []
+  },
+  {
+    "dateJst": "2026-12-08",
+    "timeJst": "29:00",
+    "utcDate": "2026-12-08T20:00:00Z",
+    "competition": "CL",
+    "league": "🇪🇺 UEFAチャンピオンズリーグ",
+    "homeNameJa": "バルセロナ",
+    "awayNameJa": "マンチェスター・シティ",
     "homeJp": [],
     "awayJp": []
   },
@@ -3856,28 +3867,6 @@
       "岩田智輝",
       "藤本寛也"
     ],
-    "awayJp": []
-  },
-  {
-    "dateJst": "2026-12-08",
-    "timeJst": "29:00",
-    "utcDate": "2026-12-08T20:00:00Z",
-    "competition": "CL",
-    "league": "🇪🇺 UEFAチャンピオンズリーグ",
-    "homeNameJa": "ローマ",
-    "awayNameJa": "Sporting Clube de Portugal",
-    "homeJp": [],
-    "awayJp": []
-  },
-  {
-    "dateJst": "2026-12-08",
-    "timeJst": "29:00",
-    "utcDate": "2026-12-08T20:00:00Z",
-    "competition": "CL",
-    "league": "🇪🇺 UEFAチャンピオンズリーグ",
-    "homeNameJa": "バルセロナ",
-    "awayNameJa": "マンチェスター・シティ",
-    "homeJp": [],
     "awayJp": []
   },
   {
@@ -3930,6 +3919,32 @@
     "dateJst": "2026-12-09",
     "timeJst": "29:00",
     "utcDate": "2026-12-09T20:00:00Z",
+    "competition": "ELC",
+    "league": "🏴 EFLチャンピオンシップ",
+    "homeNameJa": "サウサンプトン",
+    "awayNameJa": "バーンリー",
+    "homeJp": [
+      "松木玖生"
+    ],
+    "awayJp": [
+      "旗手怜央"
+    ]
+  },
+  {
+    "dateJst": "2026-12-09",
+    "timeJst": "29:00",
+    "utcDate": "2026-12-09T20:00:00Z",
+    "competition": "CL",
+    "league": "🇪🇺 UEFAチャンピオンズリーグ",
+    "homeNameJa": "Racing Club de Lens",
+    "awayNameJa": "FK Bodø/Glimt",
+    "homeJp": [],
+    "awayJp": []
+  },
+  {
+    "dateJst": "2026-12-09",
+    "timeJst": "29:00",
+    "utcDate": "2026-12-09T20:00:00Z",
     "competition": "CL",
     "league": "🇪🇺 UEFAチャンピオンズリーグ",
     "homeNameJa": "アーセナル",
@@ -3961,32 +3976,6 @@
     "homeJp": [
       "佐野航大"
     ],
-    "awayJp": []
-  },
-  {
-    "dateJst": "2026-12-09",
-    "timeJst": "29:00",
-    "utcDate": "2026-12-09T20:00:00Z",
-    "competition": "ELC",
-    "league": "🏴 EFLチャンピオンシップ",
-    "homeNameJa": "サウサンプトン",
-    "awayNameJa": "バーンリー",
-    "homeJp": [
-      "松木玖生"
-    ],
-    "awayJp": [
-      "旗手怜央"
-    ]
-  },
-  {
-    "dateJst": "2026-12-09",
-    "timeJst": "29:00",
-    "utcDate": "2026-12-09T20:00:00Z",
-    "competition": "CL",
-    "league": "🇪🇺 UEFAチャンピオンズリーグ",
-    "homeNameJa": "Racing Club de Lens",
-    "awayNameJa": "FK Bodø/Glimt",
-    "homeJp": [],
     "awayJp": []
   },
   {
@@ -4461,10 +4450,10 @@
     "dateJst": "2026-12-11",
     "timeJst": "28:45",
     "utcDate": "2026-12-11T19:45:00Z",
-    "competition": "FL1",
-    "league": "🇫🇷 リーグ・アン",
-    "homeNameJa": "AJ Auxerre",
-    "awayNameJa": "Toulouse FC",
+    "competition": "SA",
+    "league": "🇮🇹 セリエA",
+    "homeNameJa": "Udinese Calcio",
+    "awayNameJa": "Frosinone Calcio",
     "homeJp": [],
     "awayJp": []
   },
@@ -4472,10 +4461,10 @@
     "dateJst": "2026-12-11",
     "timeJst": "28:45",
     "utcDate": "2026-12-11T19:45:00Z",
-    "competition": "SA",
-    "league": "🇮🇹 セリエA",
-    "homeNameJa": "Udinese Calcio",
-    "awayNameJa": "Frosinone Calcio",
+    "competition": "FL1",
+    "league": "🇫🇷 リーグ・アン",
+    "homeNameJa": "AJ Auxerre",
+    "awayNameJa": "Toulouse FC",
     "homeJp": [],
     "awayJp": []
   },
@@ -4533,17 +4522,6 @@
     "utcDate": "2026-12-12T14:30:00Z",
     "competition": "BL1",
     "league": "🇩🇪 ブンデスリーガ",
-    "homeNameJa": "VfB Stuttgart",
-    "awayNameJa": "1. FC Union Berlin",
-    "homeJp": [],
-    "awayJp": []
-  },
-  {
-    "dateJst": "2026-12-12",
-    "timeJst": "23:30",
-    "utcDate": "2026-12-12T14:30:00Z",
-    "competition": "BL1",
-    "league": "🇩🇪 ブンデスリーガ",
     "homeNameJa": "ドルトムント",
     "awayNameJa": "FC Augsburg",
     "homeJp": [
@@ -4568,62 +4546,20 @@
     "utcDate": "2026-12-12T14:30:00Z",
     "competition": "BL1",
     "league": "🇩🇪 ブンデスリーガ",
+    "homeNameJa": "VfB Stuttgart",
+    "awayNameJa": "1. FC Union Berlin",
+    "homeJp": [],
+    "awayJp": []
+  },
+  {
+    "dateJst": "2026-12-12",
+    "timeJst": "23:30",
+    "utcDate": "2026-12-12T14:30:00Z",
+    "competition": "BL1",
+    "league": "🇩🇪 ブンデスリーガ",
     "homeNameJa": "SC Paderborn 07",
     "awayNameJa": "SV 07 Elversberg",
     "homeJp": [],
-    "awayJp": []
-  },
-  {
-    "dateJst": "2026-12-12",
-    "timeJst": "24:00",
-    "utcDate": "2026-12-12T15:00:00Z",
-    "competition": "ELC",
-    "league": "🏴 EFLチャンピオンシップ",
-    "homeNameJa": "Sheffield United FC",
-    "awayNameJa": "バーンリー",
-    "homeJp": [],
-    "awayJp": [
-      "旗手怜央"
-    ]
-  },
-  {
-    "dateJst": "2026-12-12",
-    "timeJst": "24:00",
-    "utcDate": "2026-12-12T15:00:00Z",
-    "competition": "ELC",
-    "league": "🏴 EFLチャンピオンシップ",
-    "homeNameJa": "Cardiff City FC",
-    "awayNameJa": "サウサンプトン",
-    "homeJp": [],
-    "awayJp": [
-      "松木玖生"
-    ]
-  },
-  {
-    "dateJst": "2026-12-12",
-    "timeJst": "24:00",
-    "utcDate": "2026-12-12T15:00:00Z",
-    "competition": "PL",
-    "league": "🇬🇧 プレミアリーグ",
-    "homeNameJa": "イプスウィッチ・タウン",
-    "awayNameJa": "Newcastle United FC",
-    "homeJp": [
-      "前田大然"
-    ],
-    "awayJp": []
-  },
-  {
-    "dateJst": "2026-12-12",
-    "timeJst": "24:00",
-    "utcDate": "2026-12-12T15:00:00Z",
-    "competition": "ELC",
-    "league": "🏴 EFLチャンピオンシップ",
-    "homeNameJa": "ブラックバーン",
-    "awayNameJa": "Derby County FC",
-    "homeJp": [
-      "大橋祐紀",
-      "森下龍矢"
-    ],
     "awayJp": []
   },
   {
@@ -4647,10 +4583,26 @@
     "utcDate": "2026-12-12T15:00:00Z",
     "competition": "PL",
     "league": "🇬🇧 プレミアリーグ",
-    "homeNameJa": "Fulham FC",
-    "awayNameJa": "Brentford FC",
-    "homeJp": [],
+    "homeNameJa": "イプスウィッチ・タウン",
+    "awayNameJa": "Newcastle United FC",
+    "homeJp": [
+      "前田大然"
+    ],
     "awayJp": []
+  },
+  {
+    "dateJst": "2026-12-12",
+    "timeJst": "24:00",
+    "utcDate": "2026-12-12T15:00:00Z",
+    "competition": "ELC",
+    "league": "🏴 EFLチャンピオンシップ",
+    "homeNameJa": "Portsmouth FC",
+    "awayNameJa": "バーミンガム",
+    "homeJp": [],
+    "awayJp": [
+      "岩田智輝",
+      "藤本寛也"
+    ]
   },
   {
     "dateJst": "2026-12-12",
@@ -4671,12 +4623,49 @@
     "utcDate": "2026-12-12T15:00:00Z",
     "competition": "ELC",
     "league": "🏴 EFLチャンピオンシップ",
-    "homeNameJa": "Portsmouth FC",
-    "awayNameJa": "バーミンガム",
+    "homeNameJa": "Cardiff City FC",
+    "awayNameJa": "サウサンプトン",
     "homeJp": [],
     "awayJp": [
-      "岩田智輝",
-      "藤本寛也"
+      "松木玖生"
+    ]
+  },
+  {
+    "dateJst": "2026-12-12",
+    "timeJst": "24:00",
+    "utcDate": "2026-12-12T15:00:00Z",
+    "competition": "ELC",
+    "league": "🏴 EFLチャンピオンシップ",
+    "homeNameJa": "ブラックバーン",
+    "awayNameJa": "Derby County FC",
+    "homeJp": [
+      "大橋祐紀",
+      "森下龍矢"
+    ],
+    "awayJp": []
+  },
+  {
+    "dateJst": "2026-12-12",
+    "timeJst": "24:00",
+    "utcDate": "2026-12-12T15:00:00Z",
+    "competition": "PL",
+    "league": "🇬🇧 プレミアリーグ",
+    "homeNameJa": "Fulham FC",
+    "awayNameJa": "Brentford FC",
+    "homeJp": [],
+    "awayJp": []
+  },
+  {
+    "dateJst": "2026-12-12",
+    "timeJst": "24:00",
+    "utcDate": "2026-12-12T15:00:00Z",
+    "competition": "ELC",
+    "league": "🏴 EFLチャンピオンシップ",
+    "homeNameJa": "Sheffield United FC",
+    "awayNameJa": "バーンリー",
+    "homeJp": [],
+    "awayJp": [
+      "旗手怜央"
     ]
   },
   {
@@ -4727,25 +4716,6 @@
     "dateJst": "2026-12-12",
     "timeJst": "26:30",
     "utcDate": "2026-12-12T17:30:00Z",
-    "competition": "BL1",
-    "league": "🇩🇪 ブンデスリーガ",
-    "homeNameJa": "ボルシアMG",
-    "awayNameJa": "フランクフルト",
-    "homeJp": [
-      "町野修斗",
-      "宇野禅斗",
-      "橋岡大樹",
-      "板倉滉"
-    ],
-    "awayJp": [
-      "堂安律",
-      "小杉啓太"
-    ]
-  },
-  {
-    "dateJst": "2026-12-12",
-    "timeJst": "26:30",
-    "utcDate": "2026-12-12T17:30:00Z",
     "competition": "PD",
     "league": "🇪🇸 ラ・リーガ",
     "homeNameJa": "Málaga CF",
@@ -4766,6 +4736,25 @@
   },
   {
     "dateJst": "2026-12-12",
+    "timeJst": "26:30",
+    "utcDate": "2026-12-12T17:30:00Z",
+    "competition": "BL1",
+    "league": "🇩🇪 ブンデスリーガ",
+    "homeNameJa": "ボルシアMG",
+    "awayNameJa": "フランクフルト",
+    "homeJp": [
+      "町野修斗",
+      "宇野禅斗",
+      "橋岡大樹",
+      "板倉滉"
+    ],
+    "awayJp": [
+      "堂安律",
+      "小杉啓太"
+    ]
+  },
+  {
+    "dateJst": "2026-12-12",
     "timeJst": "26:45",
     "utcDate": "2026-12-12T17:45:00Z",
     "competition": "DED",
@@ -4779,32 +4768,10 @@
     "dateJst": "2026-12-12",
     "timeJst": "28:45",
     "utcDate": "2026-12-12T19:45:00Z",
-    "competition": "FL1",
-    "league": "🇫🇷 リーグ・アン",
-    "homeNameJa": "OGC Nice",
-    "awayNameJa": "Racing Club de Lens",
-    "homeJp": [],
-    "awayJp": []
-  },
-  {
-    "dateJst": "2026-12-12",
-    "timeJst": "28:45",
-    "utcDate": "2026-12-12T19:45:00Z",
     "competition": "SA",
     "league": "🇮🇹 セリエA",
     "homeNameJa": "Como 1907",
     "awayNameJa": "Bologna FC 1909",
-    "homeJp": [],
-    "awayJp": []
-  },
-  {
-    "dateJst": "2026-12-12",
-    "timeJst": "28:45",
-    "utcDate": "2026-12-12T19:45:00Z",
-    "competition": "FL1",
-    "league": "🇫🇷 リーグ・アン",
-    "homeNameJa": "Angers SCO",
-    "awayNameJa": "RC Strasbourg Alsace",
     "homeJp": [],
     "awayJp": []
   },
@@ -4829,19 +4796,30 @@
     "utcDate": "2026-12-12T19:45:00Z",
     "competition": "FL1",
     "league": "🇫🇷 リーグ・アン",
-    "homeNameJa": "Stade Brestois 29",
-    "awayNameJa": "ES Troyes AC",
+    "homeNameJa": "OGC Nice",
+    "awayNameJa": "Racing Club de Lens",
     "homeJp": [],
     "awayJp": []
   },
   {
     "dateJst": "2026-12-12",
-    "timeJst": "29:00",
-    "utcDate": "2026-12-12T20:00:00Z",
-    "competition": "DED",
-    "league": "🇳🇱 エールディヴィジ",
-    "homeNameJa": "PEC Zwolle",
-    "awayNameJa": "SBV Excelsior",
+    "timeJst": "28:45",
+    "utcDate": "2026-12-12T19:45:00Z",
+    "competition": "FL1",
+    "league": "🇫🇷 リーグ・アン",
+    "homeNameJa": "Angers SCO",
+    "awayNameJa": "RC Strasbourg Alsace",
+    "homeJp": [],
+    "awayJp": []
+  },
+  {
+    "dateJst": "2026-12-12",
+    "timeJst": "28:45",
+    "utcDate": "2026-12-12T19:45:00Z",
+    "competition": "FL1",
+    "league": "🇫🇷 リーグ・アン",
+    "homeNameJa": "Stade Brestois 29",
+    "awayNameJa": "ES Troyes AC",
     "homeJp": [],
     "awayJp": []
   },
@@ -4853,6 +4831,17 @@
     "league": "🇪🇸 ラ・リーガ",
     "homeNameJa": "Real Betis Balompié",
     "awayNameJa": "Real Racing Club de Santander",
+    "homeJp": [],
+    "awayJp": []
+  },
+  {
+    "dateJst": "2026-12-12",
+    "timeJst": "29:00",
+    "utcDate": "2026-12-12T20:00:00Z",
+    "competition": "DED",
+    "league": "🇳🇱 エールディヴィジ",
+    "homeNameJa": "PEC Zwolle",
+    "awayNameJa": "SBV Excelsior",
     "homeJp": [],
     "awayJp": []
   },
@@ -4921,10 +4910,34 @@
     "dateJst": "2026-12-13",
     "timeJst": "23:00",
     "utcDate": "2026-12-13T14:00:00Z",
+    "competition": "FL1",
+    "league": "🇫🇷 リーグ・アン",
+    "homeNameJa": "FC Lorient",
+    "awayNameJa": "リール",
+    "homeJp": [],
+    "awayJp": [
+      "上田綺世"
+    ]
+  },
+  {
+    "dateJst": "2026-12-13",
+    "timeJst": "23:00",
+    "utcDate": "2026-12-13T14:00:00Z",
     "competition": "PL",
     "league": "🇬🇧 プレミアリーグ",
-    "homeNameJa": "サンダーランド",
-    "awayNameJa": "Nottingham Forest FC",
+    "homeNameJa": "アーセナル",
+    "awayNameJa": "ボーンマス",
+    "homeJp": [],
+    "awayJp": []
+  },
+  {
+    "dateJst": "2026-12-13",
+    "timeJst": "23:00",
+    "utcDate": "2026-12-13T14:00:00Z",
+    "competition": "SA",
+    "league": "🇮🇹 セリエA",
+    "homeNameJa": "インテル",
+    "awayNameJa": "Torino FC",
     "homeJp": [],
     "awayJp": []
   },
@@ -4945,34 +4958,10 @@
     "dateJst": "2026-12-13",
     "timeJst": "23:00",
     "utcDate": "2026-12-13T14:00:00Z",
-    "competition": "FL1",
-    "league": "🇫🇷 リーグ・アン",
-    "homeNameJa": "FC Lorient",
-    "awayNameJa": "リール",
-    "homeJp": [],
-    "awayJp": [
-      "上田綺世"
-    ]
-  },
-  {
-    "dateJst": "2026-12-13",
-    "timeJst": "23:00",
-    "utcDate": "2026-12-13T14:00:00Z",
-    "competition": "SA",
-    "league": "🇮🇹 セリエA",
-    "homeNameJa": "インテル",
-    "awayNameJa": "Torino FC",
-    "homeJp": [],
-    "awayJp": []
-  },
-  {
-    "dateJst": "2026-12-13",
-    "timeJst": "23:00",
-    "utcDate": "2026-12-13T14:00:00Z",
     "competition": "PL",
     "league": "🇬🇧 プレミアリーグ",
-    "homeNameJa": "アーセナル",
-    "awayNameJa": "ボーンマス",
+    "homeNameJa": "サンダーランド",
+    "awayNameJa": "Nottingham Forest FC",
     "homeJp": [],
     "awayJp": []
   },
@@ -5464,10 +5453,11 @@
     "utcDate": "2026-12-19T12:30:00Z",
     "competition": "ELC",
     "league": "🏴 EFLチャンピオンシップ",
-    "homeNameJa": "ブリストル・シティ",
-    "awayNameJa": "Cardiff City FC",
+    "homeNameJa": "バーミンガム",
+    "awayNameJa": "West Ham United FC",
     "homeJp": [
-      "平河悠"
+      "岩田智輝",
+      "藤本寛也"
     ],
     "awayJp": []
   },
@@ -5477,11 +5467,10 @@
     "utcDate": "2026-12-19T12:30:00Z",
     "competition": "ELC",
     "league": "🏴 EFLチャンピオンシップ",
-    "homeNameJa": "バーミンガム",
-    "awayNameJa": "West Ham United FC",
+    "homeNameJa": "ブリストル・シティ",
+    "awayNameJa": "Cardiff City FC",
     "homeJp": [
-      "岩田智輝",
-      "藤本寛也"
+      "平河悠"
     ],
     "awayJp": []
   },
@@ -5538,6 +5527,20 @@
     "utcDate": "2026-12-19T14:30:00Z",
     "competition": "BL1",
     "league": "🇩🇪 ブンデスリーガ",
+    "homeNameJa": "マインツ",
+    "awayNameJa": "1. FC Köln",
+    "homeJp": [
+      "川﨑颯太",
+      "佐野海舟"
+    ],
+    "awayJp": []
+  },
+  {
+    "dateJst": "2026-12-19",
+    "timeJst": "23:30",
+    "utcDate": "2026-12-19T14:30:00Z",
+    "competition": "BL1",
+    "league": "🇩🇪 ブンデスリーガ",
     "homeNameJa": "SV 07 Elversberg",
     "awayNameJa": "Hamburger SV",
     "homeJp": [],
@@ -5552,20 +5555,6 @@
     "homeNameJa": "FC Augsburg",
     "awayNameJa": "SC Paderborn 07",
     "homeJp": [],
-    "awayJp": []
-  },
-  {
-    "dateJst": "2026-12-19",
-    "timeJst": "23:30",
-    "utcDate": "2026-12-19T14:30:00Z",
-    "competition": "BL1",
-    "league": "🇩🇪 ブンデスリーガ",
-    "homeNameJa": "マインツ",
-    "awayNameJa": "1. FC Köln",
-    "homeJp": [
-      "川﨑颯太",
-      "佐野海舟"
-    ],
     "awayJp": []
   },
   {
@@ -5629,12 +5618,12 @@
     "utcDate": "2026-12-19T15:00:00Z",
     "competition": "ELC",
     "league": "🏴 EFLチャンピオンシップ",
-    "homeNameJa": "Wrexham AFC",
-    "awayNameJa": "QPR",
-    "homeJp": [],
-    "awayJp": [
-      "斉藤光毅"
-    ]
+    "homeNameJa": "バーンリー",
+    "awayNameJa": "Stoke City FC",
+    "homeJp": [
+      "旗手怜央"
+    ],
+    "awayJp": []
   },
   {
     "dateJst": "2026-12-19",
@@ -5642,12 +5631,12 @@
     "utcDate": "2026-12-19T15:00:00Z",
     "competition": "ELC",
     "league": "🏴 EFLチャンピオンシップ",
-    "homeNameJa": "バーンリー",
-    "awayNameJa": "Stoke City FC",
-    "homeJp": [
-      "旗手怜央"
-    ],
-    "awayJp": []
+    "homeNameJa": "Wrexham AFC",
+    "awayNameJa": "QPR",
+    "homeJp": [],
+    "awayJp": [
+      "斉藤光毅"
+    ]
   },
   {
     "dateJst": "2026-12-19",
@@ -5833,10 +5822,10 @@
     "dateJst": "2026-12-20",
     "timeJst": "23:00",
     "utcDate": "2026-12-20T14:00:00Z",
-    "competition": "SA",
-    "league": "🇮🇹 セリエA",
-    "homeNameJa": "Venezia FC",
-    "awayNameJa": "AC Monza",
+    "competition": "PL",
+    "league": "🇬🇧 プレミアリーグ",
+    "homeNameJa": "Nottingham Forest FC",
+    "awayNameJa": "Everton FC",
     "homeJp": [],
     "awayJp": []
   },
@@ -5844,10 +5833,10 @@
     "dateJst": "2026-12-20",
     "timeJst": "23:00",
     "utcDate": "2026-12-20T14:00:00Z",
-    "competition": "PL",
-    "league": "🇬🇧 プレミアリーグ",
-    "homeNameJa": "Nottingham Forest FC",
-    "awayNameJa": "Everton FC",
+    "competition": "SA",
+    "league": "🇮🇹 セリエA",
+    "homeNameJa": "Venezia FC",
+    "awayNameJa": "AC Monza",
     "homeJp": [],
     "awayJp": []
   },
@@ -6045,6 +6034,17 @@
     "dateJst": "2026-12-21",
     "timeJst": "29:00",
     "utcDate": "2026-12-21T20:00:00Z",
+    "competition": "PD",
+    "league": "🇪🇸 ラ・リーガ",
+    "homeNameJa": "Athletic Club",
+    "awayNameJa": "Real Betis Balompié",
+    "homeJp": [],
+    "awayJp": []
+  },
+  {
+    "dateJst": "2026-12-21",
+    "timeJst": "29:00",
+    "utcDate": "2026-12-21T20:00:00Z",
     "competition": "PL",
     "league": "🇬🇧 プレミアリーグ",
     "homeNameJa": "チェルシー",
@@ -6053,17 +6053,6 @@
     "awayJp": [
       "鈴木彩艶"
     ]
-  },
-  {
-    "dateJst": "2026-12-21",
-    "timeJst": "29:00",
-    "utcDate": "2026-12-21T20:00:00Z",
-    "competition": "PD",
-    "league": "🇪🇸 ラ・リーガ",
-    "homeNameJa": "Athletic Club",
-    "awayNameJa": "Real Betis Balompié",
-    "homeJp": [],
-    "awayJp": []
   },
   {
     "dateJst": "2027-01-21",
